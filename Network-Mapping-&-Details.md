@@ -7,7 +7,7 @@ Host Octet | Services
 xxx.xxx.xxx.1 | Gateway (Bridge IP)
 xxx.xxx.xxx.10-49 | Managed VMs
 xxx.xxx.xxx.50-99 | Dev VMs 
-xxx.xxx.xxx.110-149 | Managed LXCs
+xxx.xxx.xxx.100-149 | Managed LXCs
 xxx.xxx.xxx.150-199 | Dev LXCs
 
 * All resources will be a part of milanonet. 
