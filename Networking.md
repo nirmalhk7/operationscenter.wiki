@@ -5,7 +5,7 @@
 Host Octet | Services
 --- | ---
 xxx.xxx.xxx.1 | Gateway (Bridge IP)
-xxx.xxx.xxx.110-149 | Managed VMs
+xxx.xxx.xxx.101-149 | Managed VMs
 xxx.xxx.xxx.150-199 | Dev VMs 
 xxx.xxx.xxx.200-224 | Managed LXCs
 xxx.xxx.xxx.225-250 | Dev LXCs
