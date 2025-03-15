@@ -20,6 +20,7 @@ I've never been the engineer of the hardware kind. There is a long running joke 
 
 ## Datacenter Level
 > Ensure adding the network octets to these IPs
+
 Host Octet | Services
 --- | ---
 xxx.xxx.xxx.1 | Gateway (Bridge IP)
