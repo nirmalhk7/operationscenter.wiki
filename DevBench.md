@@ -1,0 +1,4 @@
+- Gitea - Repositories
+- Bugsink - Error tracking
+- Sonarqube
+- CI/CD Platform
