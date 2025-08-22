@@ -11,3 +11,10 @@ We're breaking our virtual resources to two parts:
 
 An NginX resource will sit between the 3 tiers to handle routing.
 > TODO: See if a separate NginX can be used for the live tier.
+
+## Expected IPSets
+- Each IPSet for 'dev', 'live', 'mgd'.
+
+## Expected Resource Groups/ Proxmox-Level
+- 'dev-sg' or unlabelled - Full access to everything.
+- 'mgd-sg' - Heavily restricted access.
